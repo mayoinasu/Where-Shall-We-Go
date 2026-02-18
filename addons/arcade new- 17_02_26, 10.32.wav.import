@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c0ml2b5phwgin"
+path="res://.godot/imported/arcade new- 17_02_26, 10.32.wav-5bce87df2d3686a68ecd0d0de2b1eb28.sample"
+
+[deps]
+
+source_file="res://addons/arcade new- 17_02_26, 10.32.wav"
+dest_files=["res://.godot/imported/arcade new- 17_02_26, 10.32.wav-5bce87df2d3686a68ecd0d0de2b1eb28.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
