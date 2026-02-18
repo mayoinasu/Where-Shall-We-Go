@@ -1,0 +1,87 @@
+[gd_scene load_steps=10 format=3 uid="uid://b61p6s7qutycj"]
+
+[ext_resource type="Script" uid="uid://c6euno5n66ec4" path="res://after-movie.gd" id="1_4bi74"]
+[ext_resource type="Texture2D" uid="uid://co1v7q07pnj75" path="res://images/New Piskel - after-3.png.png" id="2_8qdrw"]
+[ext_resource type="Texture2D" uid="uid://dnyxr2uxc7xlj" path="res://images/wswg boy walk basic - R-6.png.png" id="3_d7pm3"]
+[ext_resource type="Texture2D" uid="uid://pukmaeu1n33y" path="res://images/girl sit.png.png" id="4_0e4l1"]
+[ext_resource type="FontFile" uid="uid://bvdb8v07s2a4i" path="res://addons/depixel/DePixelBreitFett.ttf" id="5_mv443"]
+[ext_resource type="PackedScene" uid="uid://re2033yhaq3c" path="res://mc-default.tscn" id="6_f2l4h"]
+[ext_resource type="PackedScene" uid="uid://1pgffmm0jlrm" path="res://boy.tscn" id="7_mpo2j"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_1oblj"]
+radius = 87.0
+height = 754.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j8mlp"]
+size = Vector2(191.5, 393)
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_4bi74")
+
+[node name="Parallax2D" type="Parallax2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(3074, 858)
+scale = Vector2(0.48, 0.48)
+texture = ExtResource("2_8qdrw")
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="Area2D"]
+position = Vector2(5197, 1154)
+scale = Vector2(0.45, 0.45)
+texture = ExtResource("3_d7pm3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(5014, 1087)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_1oblj")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Area2D"]
+position = Vector2(4782.0005, 1100)
+scale = Vector2(0.45, 0.45)
+texture = ExtResource("4_0e4l1")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 2764.0
+offset_top = 95.0
+offset_right = 3881.0
+offset_bottom = 171.0
+theme_override_fonts/font = ExtResource("5_mv443")
+theme_override_font_sizes/font_size = 60
+text = "GAME CENTER"
+
+[node name="Label" type="Label" parent="Label"]
+layout_mode = 0
+offset_left = 1132.0
+offset_top = 407.0
+offset_right = 2031.0
+offset_bottom = 512.0
+theme_override_colors/font_color = Color(0.9415774, 0.57361436, 0.7471302, 1)
+theme_override_fonts/font = ExtResource("5_mv443")
+theme_override_font_sizes/font_size = 30
+text = "NEW
+  GAME!"
+
+[node name="Area2D2" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2"]
+position = Vector2(3046.25, 963.5)
+shape = SubResource("RectangleShape2D_j8mlp")
+
+[node name="girl" parent="." instance=ExtResource("6_f2l4h")]
+position = Vector2(4774, 1064)
+scale = Vector2(0.45, 0.45)
+
+[node name="Camera2D" type="Camera2D" parent="girl"]
+limit_left = -3
+limit_top = 0
+limit_right = 6143
+limit_bottom = 1718
+
+[node name="boy" parent="." instance=ExtResource("7_mpo2j")]
+position = Vector2(5187, 1077)
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_entered" from="Area2D2" to="." method="_on_area_2d_2_body_entered"]

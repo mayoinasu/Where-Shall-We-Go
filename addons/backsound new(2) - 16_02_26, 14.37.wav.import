@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://daxg808eqwiik"
+path="res://.godot/imported/backsound new(2) - 16_02_26, 14.37.wav-1f03b6082fa541492842cf1b1336966f.sample"
+
+[deps]
+
+source_file="res://addons/backsound new(2) - 16_02_26, 14.37.wav"
+dest_files=["res://.godot/imported/backsound new(2) - 16_02_26, 14.37.wav-1f03b6082fa541492842cf1b1336966f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=2
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,258 @@
+[gd_scene load_steps=25 format=3 uid="uid://b3ig4s8wkcf6v"]
+
+[ext_resource type="Script" uid="uid://bsa8tc4b1f0c2" path="res://movie.gd" id="1_2brq5"]
+[ext_resource type="Texture2D" uid="uid://dvl5iwemxbswd" path="res://images/up down/sprite_4.png" id="1_8tigl"]
+[ext_resource type="Texture2D" uid="uid://codht6c4i1lbe" path="res://images/MOVIES/sprite_0.png" id="2_l5vi6"]
+[ext_resource type="Texture2D" uid="uid://dslsm4k14keqi" path="res://up down (4)/buttonn_0.png" id="3_fmx0e"]
+[ext_resource type="Texture2D" uid="uid://btqh4p03w6nbj" path="res://up down (4)/buttonn_1.png" id="4_4jiu1"]
+[ext_resource type="Texture2D" uid="uid://bocrauguhnhg0" path="res://up down (4)/buttonn_2.png" id="4_v0gjm"]
+[ext_resource type="Texture2D" uid="uid://ct87sd7jh2umw" path="res://up down (4)/buttonn_3.png" id="5_2brq5"]
+[ext_resource type="Texture2D" uid="uid://dkxfe7hvdosmm" path="res://images/where shall we go - expression/face_3.png" id="6_f0bea"]
+[ext_resource type="Texture2D" uid="uid://cmteul5pcp1iw" path="res://images/boy face/sprite_2.png" id="7_bt8jb"]
+[ext_resource type="Texture2D" uid="uid://c5cmunjcx7k6c" path="res://images/where shall we go - expression/face_1.png" id="7_otwv1"]
+[ext_resource type="FontFile" uid="uid://qs8imm2a08bg" path="res://addons/depixel/DePixelBreit.ttf" id="8_epeor"]
+[ext_resource type="FontFile" uid="uid://c8c02qsr6w3mu" path="res://addons/depixel/DePixelIllegible.ttf" id="9_g0lum"]
+[ext_resource type="Texture2D" uid="uid://canll0dsi1puq" path="res://images/where shall we go - expression/face_0.png" id="10_2gaxt"]
+[ext_resource type="Texture2D" uid="uid://cdttj2etnn33m" path="res://images/MOVIES/sprite_1.png" id="10_s0npp"]
+[ext_resource type="Texture2D" uid="uid://yu7ixatie0wq" path="res://images/MOVIES/sprite_2.png" id="11_ab764"]
+[ext_resource type="Texture2D" uid="uid://cn2fu8qhqdkgy" path="res://images/boy face/sprite_0.png" id="11_bnjbk"]
+[ext_resource type="Texture2D" uid="uid://cnl6tgpahcshm" path="res://images/where shall we go - expression/face_2.png" id="12_fb7wf"]
+[ext_resource type="Texture2D" uid="uid://1p6otvd3ej7p" path="res://images/MOVIES/sprite_4.png" id="13_63hyo"]
+[ext_resource type="Texture2D" uid="uid://bvn6jdtfdbhth" path="res://images/MOVIES/sprite_3.png" id="14_155mo"]
+[ext_resource type="Texture2D" uid="uid://dunaqdy1446wo" path="res://up down (4)/buttonn_5.png" id="20_g0lum"]
+[ext_resource type="Texture2D" uid="uid://clr3mr5qpp3p6" path="res://up down (4)/buttonn_6.png" id="21_s0npp"]
+[ext_resource type="FontFile" uid="uid://c04ihkujxwf2g" path="res://addons/depixel/depixelhalbfett.woff" id="22_ab764"]
+[ext_resource type="Texture2D" uid="uid://byg2fwda01ice" path="res://up down (4)/buttonn_7.png" id="23_ab764"]
+[ext_resource type="FontFile" uid="uid://4y5kng6m8mi2" path="res://addons/depixel/depixelhalbfett.woff2" id="24_fb7wf"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_2brq5")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(1410, 1398)
+scale = Vector2(2, 2)
+texture = ExtResource("1_8tigl")
+
+[node name="movie1" type="Node2D" parent="."]
+
+[node name="poster" type="Sprite2D" parent="movie1"]
+position = Vector2(1444, 867.00006)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("2_l5vi6")
+
+[node name="girl1" type="Sprite2D" parent="movie1"]
+position = Vector2(2375, 725)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("6_f0bea")
+
+[node name="boy1" type="Sprite2D" parent="movie1"]
+position = Vector2(457, 691)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("7_bt8jb")
+
+[node name="Label" type="Label" parent="movie1"]
+offset_left = 1069.0
+offset_top = 1202.0
+offset_right = 1835.0
+offset_bottom = 1254.0
+theme_override_fonts/font = ExtResource("8_epeor")
+theme_override_font_sizes/font_size = 50
+text = "Genre: Romance, Drama"
+metadata/_edit_use_anchors_ = true
+
+[node name="Label2" type="Label" parent="movie1"]
+offset_left = 1311.0
+offset_top = 1050.0
+offset_right = 1569.0
+offset_bottom = 1076.0
+theme_override_fonts/font = ExtResource("9_g0lum")
+theme_override_font_sizes/font_size = 30
+text = "Our Beloved Winter"
+metadata/_edit_use_anchors_ = true
+
+[node name="movie2" type="Node2D" parent="."]
+
+[node name="poster" type="Sprite2D" parent="movie2"]
+position = Vector2(1444, 867.00006)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("10_s0npp")
+
+[node name="girl2" type="Sprite2D" parent="movie2"]
+position = Vector2(2375, 725)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("10_2gaxt")
+
+[node name="boy2" type="Sprite2D" parent="movie2"]
+position = Vector2(457, 691)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("7_bt8jb")
+
+[node name="Label" type="Label" parent="movie2"]
+offset_left = 1069.0
+offset_top = 1202.0
+offset_right = 1835.0
+offset_bottom = 1254.0
+theme_override_fonts/font = ExtResource("8_epeor")
+theme_override_font_sizes/font_size = 50
+text = "Genre: Romance, Fantasy"
+metadata/_edit_use_anchors_ = true
+
+[node name="movie3" type="Node2D" parent="."]
+
+[node name="poster" type="Sprite2D" parent="movie3"]
+position = Vector2(1444, 867.00006)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("11_ab764")
+
+[node name="girl3" type="Sprite2D" parent="movie3"]
+position = Vector2(2375, 725)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("12_fb7wf")
+
+[node name="boy3" type="Sprite2D" parent="movie3"]
+position = Vector2(457, 691)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("11_bnjbk")
+
+[node name="Label" type="Label" parent="movie3"]
+offset_left = 1069.0
+offset_top = 1202.0
+offset_right = 1835.0
+offset_bottom = 1254.0
+theme_override_fonts/font = ExtResource("8_epeor")
+theme_override_font_sizes/font_size = 50
+text = "Genre: Mystery, Thriller"
+metadata/_edit_use_anchors_ = true
+
+[node name="movie4" type="Node2D" parent="."]
+
+[node name="poster" type="Sprite2D" parent="movie4"]
+position = Vector2(1444, 867.00006)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("13_63hyo")
+
+[node name="girl4" type="Sprite2D" parent="movie4"]
+position = Vector2(2375, 725)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("10_2gaxt")
+
+[node name="boy4" type="Sprite2D" parent="movie4"]
+position = Vector2(457, 691)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("11_bnjbk")
+
+[node name="Label" type="Label" parent="movie4"]
+offset_left = 1040.0
+offset_top = 1202.0
+offset_right = 1858.0
+offset_bottom = 1254.0
+theme_override_fonts/font = ExtResource("8_epeor")
+theme_override_font_sizes/font_size = 50
+text = "Genre: Mystery, Romance"
+metadata/_edit_use_anchors_ = true
+
+[node name="movie5" type="Node2D" parent="."]
+
+[node name="poster" type="Sprite2D" parent="movie5"]
+position = Vector2(1444, 867.00006)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("14_155mo")
+
+[node name="girl5" type="Sprite2D" parent="movie5"]
+position = Vector2(2375, 725)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("7_otwv1")
+
+[node name="boy5" type="Sprite2D" parent="movie5"]
+position = Vector2(457, 691)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("11_bnjbk")
+
+[node name="Label" type="Label" parent="movie5"]
+offset_left = 1069.0
+offset_top = 1202.0
+offset_right = 1835.0
+offset_bottom = 1254.0
+theme_override_fonts/font = ExtResource("8_epeor")
+theme_override_font_sizes/font_size = 50
+text = "Genre: Mystery, Drama"
+metadata/_edit_use_anchors_ = true
+
+[node name="default" type="Node2D" parent="."]
+
+[node name="up" type="TextureButton" parent="default"]
+offset_left = 1345.0
+offset_top = 102.0
+offset_right = 1547.0
+offset_bottom = 304.0
+texture_normal = ExtResource("3_fmx0e")
+texture_pressed = ExtResource("4_4jiu1")
+
+[node name="down" type="TextureButton" parent="default"]
+offset_left = 1345.0
+offset_top = 1404.0
+offset_right = 1547.0
+offset_bottom = 1606.0
+texture_normal = ExtResource("4_v0gjm")
+texture_pressed = ExtResource("5_2brq5")
+
+[node name="girl" type="Sprite2D" parent="."]
+position = Vector2(2375, 725)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("10_2gaxt")
+
+[node name="boy" type="Sprite2D" parent="."]
+position = Vector2(457, 691)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("11_bnjbk")
+
+[node name="button" type="Node2D" parent="."]
+
+[node name="TextureButton" type="TextureButton" parent="button"]
+offset_left = 1179.0
+offset_top = 1088.0
+offset_right = 1381.0
+offset_bottom = 1290.0
+scale = Vector2(2.7, 2.7)
+texture_normal = ExtResource("20_g0lum")
+texture_pressed = ExtResource("21_s0npp")
+
+[node name="Label" type="Label" parent="button"]
+offset_left = 1324.0
+offset_top = 1335.0
+offset_right = 1576.0
+offset_bottom = 1387.0
+theme_override_colors/font_color = Color(0.46212786, 0.3018226, 0.15100059, 1)
+theme_override_fonts/font = ExtResource("22_ab764")
+theme_override_font_sizes/font_size = 30
+text = "Buy Tickets!"
+
+[node name="soldout" type="Node2D" parent="."]
+
+[node name="Sprite2D2" type="Sprite2D" parent="soldout"]
+position = Vector2(1469, 787.99994)
+scale = Vector2(4.3267336, 2.5940588)
+texture = ExtResource("23_ab764")
+
+[node name="Label" type="Label" parent="soldout"]
+offset_left = 1321.0
+offset_top = 741.0
+offset_right = 1628.0
+offset_bottom = 828.0
+theme_override_fonts/font = ExtResource("24_fb7wf")
+theme_override_font_sizes/font_size = 50
+text = "SOLD OUT"
+
+[node name="girl2" type="Sprite2D" parent="."]
+position = Vector2(2375, 725)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("12_fb7wf")
+
+[node name="boy2" type="Sprite2D" parent="."]
+position = Vector2(457, 691)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("7_bt8jb")
+
+[connection signal="pressed" from="default/up" to="." method="_on_up_pressed"]
+[connection signal="pressed" from="default/down" to="." method="_on_down_pressed"]
+[connection signal="pressed" from="button/TextureButton" to="." method="_on_texture_button_pressed"]

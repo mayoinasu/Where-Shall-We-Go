@@ -1,0 +1,214 @@
+[gd_scene load_steps=25 format=3 uid="uid://bcqhc61lu7i8l"]
+
+[ext_resource type="Script" uid="uid://b3a8iqm6whkk" path="res://dress_up.gd" id="1_b57sw"]
+[ext_resource type="Texture2D" uid="uid://bvkrcry264q1b" path="res://images/dress-up-page-1.png.png" id="1_v1an0"]
+[ext_resource type="Texture2D" uid="uid://c1e3x13vxvt2u" path="res://images/where shall we go_ dress-up (1)/dress-up_00.png" id="2_cdib6"]
+[ext_resource type="Texture2D" uid="uid://jky240t1u1ng" path="res://images/where shall we go_ dress-up (1)/where shall we go_ dress-up-10.png (1).png" id="4_b57sw"]
+[ext_resource type="Texture2D" uid="uid://bchup3vawji3t" path="res://images/where shall we go_ dress-up (1)/dress-up_08.png" id="4_yedno"]
+[ext_resource type="Texture2D" uid="uid://2wqf0vqis60q" path="res://images/where shall we go_ dress-up (1)/dress-up_07.png" id="5_i6h6s"]
+[ext_resource type="Texture2D" uid="uid://cmdhgw13nto6x" path="res://images/where shall we go_ dress-up (1)/dress-up_04.png" id="6_ab612"]
+[ext_resource type="Texture2D" uid="uid://dmqydu1ohdhqg" path="res://images/where shall we go_ dress-up (1)/dress-up_03.png" id="7_tduwg"]
+[ext_resource type="Texture2D" uid="uid://d0qn4ocpohl40" path="res://images/where shall we go_ dress-up (1)/dress-up_02.png" id="8_l85xp"]
+[ext_resource type="Texture2D" uid="uid://12ui5ut3rn4x" path="res://images/where shall we go_ dress-up (1)/dress-up_14.png" id="9_wbovf"]
+[ext_resource type="Texture2D" uid="uid://di4xdjxr7ftx4" path="res://images/arrow (2)/sprite_0.png" id="10_i6h6s"]
+[ext_resource type="Texture2D" uid="uid://d07s7tct8fvnd" path="res://images/where shall we go_ dress-up (1)/dress-up_12.png" id="11_5xkhn"]
+[ext_resource type="Texture2D" uid="uid://do7l5y2g7jgg8" path="res://images/arrow (2)/sprite_1.png" id="11_ab612"]
+[ext_resource type="Texture2D" uid="uid://bo1lylsyodfgi" path="res://images/where shall we go_ dress-up (1)/where shall we go_ dress-up-15.png (1).png" id="12_5xkhn"]
+[ext_resource type="Texture2D" uid="uid://dqljmfqm33pg4" path="res://images/arrow (2)/sprite_2.png" id="12_tduwg"]
+[ext_resource type="Texture2D" uid="uid://dacujlonglwlf" path="res://images/arrow (2)/sprite_3.png" id="13_l85xp"]
+[ext_resource type="Texture2D" uid="uid://c5cmunjcx7k6c" path="res://images/where shall we go - expression/face_1.png" id="17_5xkhn"]
+[ext_resource type="Texture2D" uid="uid://canll0dsi1puq" path="res://images/where shall we go - expression/face_0.png" id="18_ffbe4"]
+[ext_resource type="Texture2D" uid="uid://cnl6tgpahcshm" path="res://images/where shall we go - expression/face_2.png" id="19_he85u"]
+[ext_resource type="Texture2D" uid="uid://dkxfe7hvdosmm" path="res://images/where shall we go - expression/face_3.png" id="20_hdk7y"]
+[ext_resource type="Texture2D" uid="uid://bdnug4rtae4gw" path="res://images/text box-1.png.png" id="21_hdk7y"]
+[ext_resource type="FontFile" uid="uid://c3ft76yjg15e0" path="res://addons/depixel/DePixelHalbfett.ttf" id="22_i4ygn"]
+[ext_resource type="Texture2D" uid="uid://xdlam317evix" path="res://images/text box-2.png (1).png" id="22_nxy5p"]
+[ext_resource type="FontFile" uid="uid://qs8imm2a08bg" path="res://addons/depixel/DePixelBreit.ttf" id="24_nxy5p"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_b57sw")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(1383, 865)
+scale = Vector2(0.32, 0.32)
+texture = ExtResource("1_v1an0")
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+position = Vector2(640, 855)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("2_cdib6")
+
+[node name="bot-2" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(640, 855)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("4_b57sw")
+
+[node name="bot-3" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(640, 855)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("6_ab612")
+
+[node name="bot-1" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(640, 855)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("9_wbovf")
+
+[node name="top-2" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(640, 855)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("4_yedno")
+
+[node name="top-3" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(640, 855)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("7_tduwg")
+
+[node name="acc-1" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(640, 855)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("11_5xkhn")
+
+[node name="acc-3" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(640, 855)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("8_l85xp")
+
+[node name="acc-2" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(640, 855)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("5_i6h6s")
+
+[node name="top-1" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(640, 855)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("12_5xkhn")
+
+[node name="button" type="Node2D" parent="."]
+
+[node name="TextureButton" type="TextureButton" parent="button"]
+offset_left = 1186.0
+offset_top = 702.0
+offset_right = 1506.0
+offset_bottom = 1022.0
+texture_normal = ExtResource("10_i6h6s")
+texture_pressed = ExtResource("11_ab612")
+
+[node name="TextureButton2" type="TextureButton" parent="button"]
+offset_left = 1172.0
+offset_top = 1083.0
+offset_right = 1492.0
+offset_bottom = 1403.0
+texture_normal = ExtResource("10_i6h6s")
+texture_pressed = ExtResource("11_ab612")
+
+[node name="TextureButton3" type="TextureButton" parent="button"]
+offset_left = 1172.0
+offset_top = 338.0
+offset_right = 1492.0
+offset_bottom = 658.0
+texture_normal = ExtResource("10_i6h6s")
+texture_pressed = ExtResource("11_ab612")
+
+[node name="TextureButton4" type="TextureButton" parent="button"]
+offset_left = 158.0
+offset_top = 345.0
+offset_right = 478.0
+offset_bottom = 665.0
+texture_normal = ExtResource("12_tduwg")
+texture_pressed = ExtResource("13_l85xp")
+
+[node name="TextureButton5" type="TextureButton" parent="button"]
+offset_left = 165.0
+offset_top = 698.0
+offset_right = 485.0
+offset_bottom = 1018.0
+texture_normal = ExtResource("12_tduwg")
+texture_pressed = ExtResource("13_l85xp")
+
+[node name="TextureButton6" type="TextureButton" parent="button"]
+offset_left = 144.0
+offset_top = 1083.0
+offset_right = 464.0
+offset_bottom = 1403.0
+texture_normal = ExtResource("12_tduwg")
+texture_pressed = ExtResource("13_l85xp")
+
+[node name="face-flat" type="Sprite2D" parent="."]
+position = Vector2(2277, 783)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("17_5xkhn")
+
+[node name="face-happy" type="Sprite2D" parent="."]
+position = Vector2(2277, 783)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("18_ffbe4")
+
+[node name="face-concern" type="Sprite2D" parent="."]
+position = Vector2(2277, 783)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("19_he85u")
+
+[node name="face-star" type="Sprite2D" parent="."]
+position = Vector2(2277, 783)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("20_hdk7y")
+
+[node name="next-button" type="Node2D" parent="."]
+
+[node name="TextureButton" type="TextureButton" parent="next-button"]
+offset_left = 2065.0
+offset_top = 92.99999
+offset_right = 4085.0002
+offset_bottom = 2113.0
+scale = Vector2(0.2, 0.2)
+texture_normal = ExtResource("21_hdk7y")
+texture_pressed = ExtResource("22_nxy5p")
+
+[node name="Label" type="Label" parent="next-button"]
+offset_left = 2106.0
+offset_top = 270.0
+offset_right = 2435.0
+offset_bottom = 356.0
+theme_override_colors/font_color = Color(0.3304599, 0.19011226, 0.11568359, 1)
+theme_override_fonts/font = ExtResource("22_i4ygn")
+theme_override_font_sizes/font_size = 50
+text = "Dress Up!"
+
+[node name="Label" type="Label" parent="."]
+offset_left = 1828.0
+offset_top = 150.0
+offset_right = 2682.0
+offset_bottom = 192.0
+theme_override_colors/font_color = Color(0.5668831, 0.28708068, 0.24715292, 1)
+theme_override_fonts/font = ExtResource("24_nxy5p")
+theme_override_font_sizes/font_size = 30
+text = "Click the button to continue"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="."]
+offset_left = 379.0
+offset_top = 171.0
+offset_right = 1233.0
+offset_bottom = 248.0
+theme_override_colors/font_color = Color(0.5668831, 0.28708068, 0.24715292, 1)
+theme_override_fonts/font = ExtResource("24_nxy5p")
+theme_override_font_sizes/font_size = 30
+text = "Click the buttons to change the outfit"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="button/TextureButton" to="." method="top_right"]
+[connection signal="pressed" from="button/TextureButton2" to="." method="bot_right"]
+[connection signal="pressed" from="button/TextureButton3" to="." method="acc_right"]
+[connection signal="pressed" from="button/TextureButton4" to="." method="acc_left"]
+[connection signal="pressed" from="button/TextureButton5" to="." method="top_left"]
+[connection signal="pressed" from="button/TextureButton6" to="." method="bot_left"]
+[connection signal="pressed" from="next-button/TextureButton" to="." method="_on_texture_button_pressed"]

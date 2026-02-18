@@ -1,0 +1,48 @@
+[gd_scene load_steps=7 format=3 uid="uid://d117ngh4oebch"]
+
+[ext_resource type="Script" uid="uid://dby2d3a17akxc" path="res://arcade.gd" id="1_7sx8j"]
+[ext_resource type="Texture2D" uid="uid://bpbyre61325wv" path="res://images/wswg - arcade-1.png.png" id="1_kjmcv"]
+[ext_resource type="PackedScene" uid="uid://re2033yhaq3c" path="res://mc-default.tscn" id="2_4ltp0"]
+[ext_resource type="PackedScene" uid="uid://1pgffmm0jlrm" path="res://boy.tscn" id="3_7sx8j"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4ltp0"]
+size = Vector2(217, 628.5)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_7sx8j"]
+radius = 265.0
+height = 794.0
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_7sx8j")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(1649, 929)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_kjmcv")
+
+[node name="girl" parent="." instance=ExtResource("2_4ltp0")]
+position = Vector2(1076, 1039)
+scale = Vector2(0.45, 0.45)
+
+[node name="Camera2D" type="Camera2D" parent="girl"]
+limit_left = 0
+limit_top = 0
+limit_right = 3299
+limit_bottom = 1860
+
+[node name="boy" parent="." instance=ExtResource("3_7sx8j")]
+position = Vector2(704, 1049)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(2105, 1127)
+shape = SubResource("RectangleShape2D_4ltp0")
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(2061, 1104)
+shape = SubResource("CapsuleShape2D_7sx8j")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
