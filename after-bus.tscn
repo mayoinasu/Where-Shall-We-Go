@@ -1,4 +1,4 @@
-[gd_scene load_steps=45 format=3 uid="uid://bxeqjpk4bfa1b"]
+[gd_scene load_steps=47 format=3 uid="uid://bxeqjpk4bfa1b"]
 
 [ext_resource type="Texture2D" uid="uid://co1v7q07pnj75" path="res://images/New Piskel - after-3.png.png" id="1_2m6l0"]
 [ext_resource type="Script" uid="uid://bq3c5s0ropoej" path="res://after_bus.gd" id="1_cqobw"]
@@ -35,6 +35,7 @@
 [ext_resource type="Texture2D" uid="uid://itk61t7i62ml" path="res://images/arrow (2)/bus moving/sprite_02.png" id="31_71xy1"]
 [ext_resource type="Texture2D" uid="uid://c33e0jeqx524d" path="res://images/arrow (2)/bus moving/sprite_01.png" id="32_o1tvx"]
 [ext_resource type="Texture2D" uid="uid://btuttc6jx8c1g" path="res://images/arrow (2)/bus moving/sprite_00.png" id="33_vtw1p"]
+[ext_resource type="FontFile" uid="uid://nl6cdkotklec" path="res://addons/depixel/DePixelBreit.otf" id="36_dvtl4"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_1oblj"]
 radius = 87.0
@@ -302,6 +303,9 @@ _data = {
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j8mlp"]
 size = Vector2(191.5, 393)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hshma"]
+size = Vector2(245.5, 1923)
+
 [node name="Node2D" type="Node2D"]
 script = ExtResource("1_cqobw")
 
@@ -379,6 +383,37 @@ libraries = {
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2"]
 position = Vector2(4846, 1096)
 shape = SubResource("RectangleShape2D_j8mlp")
+
+[node name="Label2" type="Label" parent="."]
+modulate = Color(1, 1, 1, 0.4745098)
+offset_left = 449.0
+offset_top = 332.0
+offset_right = 1601.0
+offset_bottom = 384.0
+theme_override_fonts/font = ExtResource("36_dvtl4")
+theme_override_font_sizes/font_size = 40
+text = "Click space to continue the dialogue"
+
+[node name="Label3" type="Label" parent="."]
+modulate = Color(1, 1, 1, 0.4745098)
+offset_left = 5000.0
+offset_top = 398.0
+offset_right = 6152.0
+offset_bottom = 485.0
+theme_override_fonts/font = ExtResource("36_dvtl4")
+theme_override_font_sizes/font_size = 40
+text = "Click space to continue
+the dialogue"
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(62.25, 949)
+shape = SubResource("RectangleShape2D_hshma")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(6020, 907)
+shape = SubResource("RectangleShape2D_hshma")
 
 [connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

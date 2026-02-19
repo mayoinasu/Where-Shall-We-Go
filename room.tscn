@@ -44,7 +44,7 @@ offset_bottom = 344.0
 theme_override_colors/font_color = Color(0.5668831, 0.28708068, 0.24715292, 1)
 theme_override_fonts/font = ExtResource("4_v5vuv")
 theme_override_font_sizes/font_size = 30
-text = "Click space or enter to continue the dialogue
+text = "Click space to continue the dialogue
 Use (A and D) or arrow key to walk"
 horizontal_alignment = 1
 

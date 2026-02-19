@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3 uid="uid://b61p6s7qutycj"]
+[gd_scene load_steps=12 format=3 uid="uid://b61p6s7qutycj"]
 
 [ext_resource type="Script" uid="uid://c6euno5n66ec4" path="res://after-movie.gd" id="1_4bi74"]
 [ext_resource type="Texture2D" uid="uid://co1v7q07pnj75" path="res://images/New Piskel - after-3.png.png" id="2_8qdrw"]
@@ -7,6 +7,7 @@
 [ext_resource type="FontFile" uid="uid://bvdb8v07s2a4i" path="res://addons/depixel/DePixelBreitFett.ttf" id="5_mv443"]
 [ext_resource type="PackedScene" uid="uid://re2033yhaq3c" path="res://mc-default.tscn" id="6_f2l4h"]
 [ext_resource type="PackedScene" uid="uid://1pgffmm0jlrm" path="res://boy.tscn" id="7_mpo2j"]
+[ext_resource type="FontFile" uid="uid://nl6cdkotklec" path="res://addons/depixel/DePixelBreit.otf" id="8_3kkiy"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_1oblj"]
 radius = 87.0
@@ -14,6 +15,9 @@ height = 754.0
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j8mlp"]
 size = Vector2(191.5, 393)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c2x54"]
+size = Vector2(245.5, 1923)
 
 [node name="Node2D" type="Node2D"]
 script = ExtResource("1_4bi74")
@@ -81,6 +85,27 @@ limit_bottom = 1718
 
 [node name="boy" parent="." instance=ExtResource("7_mpo2j")]
 position = Vector2(5187, 1077)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(62.25, 949)
+shape = SubResource("RectangleShape2D_c2x54")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(6035, 899)
+shape = SubResource("RectangleShape2D_c2x54")
+
+[node name="Label2" type="Label" parent="."]
+modulate = Color(1, 1, 1, 0.4745098)
+offset_left = 5004.0
+offset_top = 348.0
+offset_right = 6156.0
+offset_bottom = 435.0
+theme_override_fonts/font = ExtResource("8_3kkiy")
+theme_override_font_sizes/font_size = 40
+text = "Click space to continue 
+the dialogue"
 
 [connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

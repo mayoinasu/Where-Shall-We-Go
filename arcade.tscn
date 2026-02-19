@@ -1,9 +1,10 @@
-[gd_scene load_steps=7 format=3 uid="uid://d117ngh4oebch"]
+[gd_scene load_steps=9 format=3 uid="uid://d117ngh4oebch"]
 
 [ext_resource type="Script" uid="uid://dby2d3a17akxc" path="res://arcade.gd" id="1_7sx8j"]
 [ext_resource type="Texture2D" uid="uid://bpbyre61325wv" path="res://images/wswg - arcade-1.png.png" id="1_kjmcv"]
 [ext_resource type="PackedScene" uid="uid://re2033yhaq3c" path="res://mc-default.tscn" id="2_4ltp0"]
 [ext_resource type="PackedScene" uid="uid://1pgffmm0jlrm" path="res://boy.tscn" id="3_7sx8j"]
+[ext_resource type="FontFile" uid="uid://nl6cdkotklec" path="res://addons/depixel/DePixelBreit.otf" id="5_j7ds0"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4ltp0"]
 size = Vector2(217, 628.5)
@@ -11,6 +12,9 @@ size = Vector2(217, 628.5)
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_7sx8j"]
 radius = 265.0
 height = 794.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7sx8j"]
+size = Vector2(245.5, 1923)
 
 [node name="Node2D" type="Node2D"]
 script = ExtResource("1_7sx8j")
@@ -44,5 +48,27 @@ shape = SubResource("RectangleShape2D_4ltp0")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
 position = Vector2(2061, 1104)
 shape = SubResource("CapsuleShape2D_7sx8j")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2"]
+position = Vector2(-1, 922)
+shape = SubResource("RectangleShape2D_7sx8j")
+
+[node name="Label" type="Label" parent="StaticBody2D2/CollisionShape2D"]
+modulate = Color(1, 1, 1, 0.4745098)
+offset_left = 2191.0
+offset_top = -301.0
+offset_right = 3343.0
+offset_bottom = -214.0
+theme_override_colors/font_color = Color(0.5347271, 0.14611647, 9.62615e-08, 1)
+theme_override_fonts/font = ExtResource("5_j7ds0")
+theme_override_font_sizes/font_size = 40
+text = "Click space to continue 
+the dialogue"
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D2"]
+position = Vector2(3238, 925)
+shape = SubResource("RectangleShape2D_7sx8j")
 
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

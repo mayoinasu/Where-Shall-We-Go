@@ -1,4 +1,4 @@
-[gd_scene load_steps=25 format=3 uid="uid://b3ig4s8wkcf6v"]
+[gd_scene load_steps=26 format=3 uid="uid://b3ig4s8wkcf6v"]
 
 [ext_resource type="Script" uid="uid://bsa8tc4b1f0c2" path="res://movie.gd" id="1_2brq5"]
 [ext_resource type="Texture2D" uid="uid://dvl5iwemxbswd" path="res://images/up down/sprite_4.png" id="1_8tigl"]
@@ -24,6 +24,7 @@
 [ext_resource type="FontFile" uid="uid://c04ihkujxwf2g" path="res://addons/depixel/depixelhalbfett.woff" id="22_ab764"]
 [ext_resource type="Texture2D" uid="uid://byg2fwda01ice" path="res://up down (4)/buttonn_7.png" id="23_ab764"]
 [ext_resource type="FontFile" uid="uid://4y5kng6m8mi2" path="res://addons/depixel/depixelhalbfett.woff2" id="24_fb7wf"]
+[ext_resource type="FontFile" uid="uid://nl6cdkotklec" path="res://addons/depixel/DePixelBreit.otf" id="25_fb7wf"]
 
 [node name="Node2D" type="Node2D"]
 script = ExtResource("1_2brq5")
@@ -252,6 +253,39 @@ texture = ExtResource("12_fb7wf")
 position = Vector2(457, 691)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("7_bt8jb")
+
+[node name="Label" type="Label" parent="."]
+modulate = Color(1, 1, 1, 0.4745098)
+offset_left = 965.0
+offset_top = 79.0
+offset_right = 2117.0
+offset_bottom = 131.0
+theme_override_fonts/font = ExtResource("25_fb7wf")
+theme_override_font_sizes/font_size = 40
+text = "Click space to continue the dialogue"
+
+[node name="Label" type="Label" parent="Label"]
+modulate = Color(1, 1, 1, 0.8509804)
+layout_mode = 0
+offset_left = 1021.0
+offset_top = 100.0
+offset_right = 2173.0
+offset_bottom = 187.0
+theme_override_fonts/font = ExtResource("25_fb7wf")
+theme_override_font_sizes/font_size = 40
+text = "<-- Click button to 
+view another movie"
+
+[node name="Label" type="Label" parent="Label/Label"]
+layout_mode = 0
+offset_left = -1619.0
+offset_top = 1301.0
+offset_right = -467.0
+offset_bottom = 1388.0
+theme_override_fonts/font = ExtResource("25_fb7wf")
+theme_override_font_sizes/font_size = 40
+text = "Click button to -->
+view another movie"
 
 [connection signal="pressed" from="default/up" to="." method="_on_up_pressed"]
 [connection signal="pressed" from="default/down" to="." method="_on_down_pressed"]

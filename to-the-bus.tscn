@@ -1,4 +1,4 @@
-[gd_scene load_steps=43 format=3 uid="uid://bl07m2ma8se66"]
+[gd_scene load_steps=44 format=3 uid="uid://bl07m2ma8se66"]
 
 [ext_resource type="Script" uid="uid://c85i42t0j1e43" path="res://to_the_bus.gd" id="1_mm34j"]
 [ext_resource type="PackedScene" uid="uid://re2033yhaq3c" path="res://mc-default.tscn" id="1_rwcpi"]
@@ -33,6 +33,7 @@
 [ext_resource type="FontFile" uid="uid://qs8imm2a08bg" path="res://addons/depixel/DePixelBreit.ttf" id="33_1eo25"]
 [ext_resource type="Texture2D" uid="uid://c33e0jeqx524d" path="res://images/arrow (2)/bus moving/sprite_01.png" id="33_yqrxe"]
 [ext_resource type="Texture2D" uid="uid://btuttc6jx8c1g" path="res://images/arrow (2)/bus moving/sprite_00.png" id="34_hn704"]
+[ext_resource type="FontFile" uid="uid://nl6cdkotklec" path="res://addons/depixel/DePixelBreit.otf" id="34_j6y20"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_e3foc"]
 size = Vector2(251, 1900)
@@ -349,14 +350,27 @@ libraries = {
 }
 
 [node name="Label" type="Label" parent="."]
-offset_left = -433.0
-offset_top = -298.0
-offset_right = 421.0
-offset_bottom = -199.0
+offset_left = -412.0
+offset_top = -320.0
+offset_right = 442.0
+offset_bottom = -221.0
 theme_override_colors/font_color = Color(0.5668831, 0.28708068, 0.24715292, 1)
 theme_override_fonts/font = ExtResource("33_1eo25")
 theme_override_font_sizes/font_size = 30
-text = "Bus Station -->"
+text = "Click space to continue 
+the dialogue
+
+Bus Station -->"
 horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="."]
+modulate = Color(1, 1, 1, 0.4745098)
+offset_left = 4634.0
+offset_top = -384.0
+offset_right = 5786.0
+offset_bottom = -332.0
+theme_override_fonts/font = ExtResource("34_j6y20")
+theme_override_font_sizes/font_size = 40
+text = "Click space to continue the dialogue"
 
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

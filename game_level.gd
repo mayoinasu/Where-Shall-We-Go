@@ -13,9 +13,9 @@ func _ready() -> void:
 	$facebox/faceboy/happy3.visible = false
 	$facebox/faceboy/concern.visible = false
 	Signals.ShowScoreVisual.connect(OnScoreVisual)
-	await get_tree().create_timer(55.0).timeout
+	await get_tree().create_timer(52.0).timeout
 	Global.arcade_attempts += 1
-	get_tree().change_scene_to_file("res://arcade.tscn")
+	get_tree().change_scene_to_file("res://arcade-after.tscn")
 
 func OnScoreVisual(text):
 	$facebox/facegirl/star.visible = (text == "PERFECT")
