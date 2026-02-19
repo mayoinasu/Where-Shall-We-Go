@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="where shall we go"
-run/main_scene="uid://chlxd1cvxmec0"
+run/main_scene="uid://d117ngh4oebch"
 config/features=PackedStringArray("4.5", "GL Compatibility")
 config/icon="res://icon.svg"
 
@@ -20,6 +20,7 @@ config/icon="res://icon.svg"
 DialogueManager="*res://DialogueManager.gd"
 AudioPlayer="*res://audio_player.tscn"
 Signals="*res://signals.tscn"
+Global="*res://Global.tscn"
 
 [editor_plugins]
 

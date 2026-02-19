@@ -1,12 +1,28 @@
-[gd_scene load_steps=5 format=3 uid="uid://chlxd1cvxmec0"]
+[gd_scene load_steps=16 format=3 uid="uid://chlxd1cvxmec0"]
 
 [ext_resource type="PackedScene" uid="uid://biiufcjdkco0" path="res://key_listener.tscn" id="1_bwyfi"]
 [ext_resource type="Script" uid="uid://sgkilqxrkjim" path="res://game_level.gd" id="1_ibsu8"]
 [ext_resource type="PackedScene" uid="uid://cf4nqhas7kpgc" path="res://score.tscn" id="2_df5pp"]
+[ext_resource type="Texture2D" uid="uid://cx3d23vx1axwe" path="res://up down (4)/buttonn_4.png" id="2_g7mx2"]
 [ext_resource type="PackedScene" uid="uid://cnb4ioiwso554" path="res://level_editor.tscn" id="4_qsd0w"]
+[ext_resource type="Texture2D" uid="uid://dkxfe7hvdosmm" path="res://images/where shall we go - expression/face_3.png" id="6_efyo6"]
+[ext_resource type="Texture2D" uid="uid://byg2fwda01ice" path="res://up down (4)/buttonn_7.png" id="7_wqyo1"]
+[ext_resource type="Texture2D" uid="uid://cnl6tgpahcshm" path="res://images/where shall we go - expression/face_2.png" id="8_5d4hl"]
+[ext_resource type="Texture2D" uid="uid://c5cmunjcx7k6c" path="res://images/where shall we go - expression/face_1.png" id="9_dv4fs"]
+[ext_resource type="Texture2D" uid="uid://canll0dsi1puq" path="res://images/where shall we go - expression/face_0.png" id="10_vugdd"]
+[ext_resource type="Texture2D" uid="uid://cn2fu8qhqdkgy" path="res://images/boy face/sprite_0.png" id="11_gm1p2"]
+[ext_resource type="Texture2D" uid="uid://csp0xaklcyhup" path="res://images/boy face/sprite_1.png" id="12_vugdd"]
+[ext_resource type="Texture2D" uid="uid://cmteul5pcp1iw" path="res://images/boy face/sprite_2.png" id="13_gm1p2"]
+[ext_resource type="Texture2D" uid="uid://bdnug4rtae4gw" path="res://images/text box-1.png.png" id="14_gm1p2"]
+[ext_resource type="FontFile" uid="uid://c3ft76yjg15e0" path="res://addons/depixel/DePixelHalbfett.ttf" id="15_qsxfn"]
 
 [node name="GameLevel" type="Node2D"]
 script = ExtResource("1_ibsu8")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(10.000092, -62)
+scale = Vector2(18.9901, 14.821782)
+texture = ExtResource("2_g7mx2")
 
 [node name="Camera2D" type="Camera2D" parent="."]
 
@@ -33,6 +49,140 @@ key_name = "r"
 offset_left = -451.0
 offset_bottom = 139.0
 
-[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
-
 [node name="LevelEditor" parent="." instance=ExtResource("4_qsd0w")]
+
+[node name="facebox" type="Node2D" parent="."]
+
+[node name="Sprite2D3" type="Sprite2D" parent="facebox"]
+texture_filter = 1
+position = Vector2(1139.0001, 527)
+scale = Vector2(4.2136736, 9.047208)
+texture = ExtResource("7_wqyo1")
+
+[node name="Sprite2D2" type="Sprite2D" parent="facebox"]
+texture_filter = 1
+position = Vector2(-1129, 527)
+scale = Vector2(4.2512374, 8.935643)
+texture = ExtResource("7_wqyo1")
+
+[node name="facegirl" type="Node2D" parent="facebox"]
+
+[node name="star" type="Sprite2D" parent="facebox/facegirl"]
+position = Vector2(-1139, 529.00006)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("6_efyo6")
+
+[node name="concern" type="Sprite2D" parent="facebox/facegirl"]
+position = Vector2(-1139, 529.00006)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("8_5d4hl")
+
+[node name="flat" type="Sprite2D" parent="facebox/facegirl"]
+position = Vector2(-1139, 529.00006)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("9_dv4fs")
+
+[node name="happy" type="Sprite2D" parent="facebox/facegirl"]
+position = Vector2(-1139, 529.00006)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("10_vugdd")
+
+[node name="happy2" type="Sprite2D" parent="facebox/facegirl"]
+position = Vector2(-1139, 529.00006)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("10_vugdd")
+
+[node name="faceboy" type="Node2D" parent="facebox"]
+
+[node name="happy" type="Sprite2D" parent="facebox/faceboy"]
+position = Vector2(1149, 533)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("11_gm1p2")
+
+[node name="flat" type="Sprite2D" parent="facebox/faceboy"]
+position = Vector2(1149, 533)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("12_vugdd")
+
+[node name="concern" type="Sprite2D" parent="facebox/faceboy"]
+position = Vector2(1149, 533)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("13_gm1p2")
+
+[node name="happy2" type="Sprite2D" parent="facebox/faceboy"]
+position = Vector2(1149, 533)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("11_gm1p2")
+
+[node name="happy3" type="Sprite2D" parent="facebox/faceboy"]
+position = Vector2(1149, 533)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("11_gm1p2")
+
+[node name="Node2D" type="Node2D" parent="."]
+
+[node name="Label3" type="Label" parent="Node2D"]
+offset_left = -596.0
+offset_top = 749.0
+offset_right = 211.0
+offset_bottom = 813.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("15_qsxfn")
+theme_override_font_sizes/font_size = 50
+text = "Q"
+
+[node name="Label3" type="Label" parent="Node2D/Label3"]
+layout_mode = 0
+offset_left = 344.0
+offset_top = 7.0
+offset_right = 1151.0
+offset_bottom = 71.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("15_qsxfn")
+theme_override_font_sizes/font_size = 50
+text = "W"
+
+[node name="Label3" type="Label" parent="Node2D/Label3/Label3"]
+layout_mode = 0
+offset_left = 396.0
+offset_top = -1.0
+offset_right = 1203.0
+offset_bottom = 63.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("15_qsxfn")
+theme_override_font_sizes/font_size = 50
+text = "E"
+
+[node name="Label2" type="Label" parent="Node2D"]
+offset_left = -1366.0
+offset_top = -524.0
+offset_right = -559.0
+offset_bottom = -460.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("15_qsxfn")
+theme_override_font_sizes/font_size = 50
+text = "Target: 16000 points"
+
+[node name="Sprite2D" type="Sprite2D" parent="Node2D"]
+scale = Vector2(0.46, 0.46)
+texture = ExtResource("14_gm1p2")
+
+[node name="Label" type="Label" parent="Node2D"]
+offset_left = -394.0
+offset_top = -5.0
+offset_right = 413.0
+offset_bottom = 59.0
+theme_override_colors/font_color = Color(0.4219013, 0.2443394, 0.15501142, 1)
+theme_override_fonts/font = ExtResource("15_qsxfn")
+theme_override_font_sizes/font_size = 50
+text = "Use QWER keys to play"
+
+[node name="Label3" type="Label" parent="."]
+offset_left = 522.0
+offset_top = 762.0
+offset_right = 1329.0
+offset_bottom = 826.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("15_qsxfn")
+theme_override_font_sizes/font_size = 50
+text = "R"

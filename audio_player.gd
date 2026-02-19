@@ -17,4 +17,5 @@ func _play_music_level():
 
 func _play_music_arcade():
 	_play_music(arcade_music)
+
 	

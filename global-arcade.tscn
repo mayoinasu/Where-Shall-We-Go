@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://drcb08q2xallm"]
+
+[sub_resource type="GDScript" id="GDScript_5gdto"]
+script/source = "extends Node
+
+var arcade_attempts = 0
+var last_score = 0
+"
+
+[node name="Node2D" type="Node2D"]
+script = SubResource("GDScript_5gdto")

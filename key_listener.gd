@@ -8,8 +8,8 @@ var falling_key_queue = []
 
 var perfect_threshold = 150
 var great_threshold = 300
-var good_threshold = 400
-var bad_threshold = 600
+var good_threshold = 500
+var bad_threshold = 700
 
 var perfect = 250
 var great = 150
@@ -32,6 +32,7 @@ func _process(delta: float) -> void:
 			get_tree().get_root().call_deferred("add_child", st_inst)
 			st_inst.SetTextInfo("MISS")
 			st_inst.global_position = global_position + Vector2(-100,-160)
+			Signals.ShowScoreVisual.emit("MISS")
 			
 		elif Input.is_action_just_pressed(key_name):
 			var text = ""
@@ -51,6 +52,7 @@ func _process(delta: float) -> void:
 				text = "BAD"
 			else:
 				text = "MISS"
+			Signals.ShowScoreVisual.emit(text)
 			key_to_pop.queue_free()
 			
 			var st_inst = score_text.instantiate()
@@ -69,8 +71,4 @@ func CreateFallingKey(button_name: String):
 		
 		falling_key_queue.push_back(fk_inst)
 
-
-func _on_random_spawn_timer_timeout() -> void:
-	#CreateFallingKey()
-	$RandomSpawnTimer.wait_time = randf_range(0.4,3)
-	$RandomSpawnTimer.start()
+	
